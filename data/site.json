@@ -1,12 +1,12 @@
 {
-  "name": "Abdul",
-  "title": "Full-Stack Developer",
-  "heroTagline": "Building scalable full-stack applications with modern cloud architecture.",
-  "bio": "I develop production-ready web applications using React, Next.js, Node.js, NestJS, PostgreSQL, Redis, and AWS. My focus is scalable architecture, real-time systems, and high-performance user experiences.",
-  "aboutBio": "I'm a Full-Stack Developer with hands-on experience across fintech, AI, e-commerce, and manufacturing — from idea to deployed production systems.\n\nCurrently at Sterlings Tech, I build Amana Pay (digital wallet & core-banking platform with payment-switch integrations) and Scribe (AI study platform with LLM pipelines, collaborative workspaces, and Stripe billing). Previously at Wimetrix, I delivered a real-time garment manufacturing KPI dashboard; at DAppster, an AI trading analysis tool powered by Google Gemini.\n\nMy personal portfolio includes four deployed full-stack projects — multi-tenant CRM, Task Studio with BullMQ & Socket.IO, and Black Pearl e-commerce (store + seller portal) — demonstrating end-to-end ownership of architecture, backend APIs, frontend UX, and cloud deployment.\n\nI work comfortably across React, Next.js, Angular, Node.js, NestJS, Express, Fastify, PostgreSQL, MongoDB, Redis, and AI integrations — with a focus on clean APIs, RBAC, real-time features, and systems that scale.",
+  "name": "Abdul Rehman",
+  "title": "Backend & AI Engineer",
+  "heroTagline": "I build the backend systems behind AI products.",
+  "bio": "Real-time voice AI agents, multi-tenant SaaS and fintech platforms. I work mainly with TypeScript, Node.js, NestJS and PostgreSQL, with Python for AI work.",
+  "aboutBio": "I'm a backend and AI engineer with hands-on experience across voice AI, fintech, SaaS and manufacturing, from database design to deployed production systems.\n\nAt Sterlings Tech, I build real-time voice AI agents for Redidial (CarGurus), a multi-tenant dealership CRM. They handle inbound and outbound phone calls with LiveKit, Twilio SIP, Deepgram and OpenAI, and use LLM tool calling for inventory search and test-drive booking. I also built its campaign engine (SMS, email, voice) on NestJS, BullMQ and Redis, and AI-to-human handoff with Twilio TaskRouter. Alongside that, I built Amana Pay, a digital wallet and core-banking platform with payment-switch integrations, and Scribe, an AI study platform with shared workspaces and Stripe billing.\n\nPreviously at DAppster, I built an AI trading analysis platform powered by Google Gemini, and at Wimetrix, a real-time garment manufacturing KPI dashboard.\n\nMy personal projects include a multi-tenant CRM, Task Studio (BullMQ and Socket.IO) and the Black Pearl e-commerce store and seller portal, all deployed end to end.\n\nI work mainly with TypeScript, Node.js (NestJS, Express, Fastify), PostgreSQL and Redis, plus Python for AI work, and React and Next.js when a project needs a frontend. Open to remote roles.",
   "email": "rehmaan.dev@gmail.com",
   "whatsapp": "03004584233",
-  "linkedin": "https://www.linkedin.com/in/abdul-rehman-05a661248",
+  "linkedin": "https://www.linkedin.com/in/rehmaandev",
   "github": "https://github.com/rehmaan4584",
   "profileImage": "/profile/profile.png",
   "resumeUrl": "/resume.pdf"
