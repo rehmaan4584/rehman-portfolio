@@ -2,28 +2,28 @@
   {
     "id": "sterlings-tech",
     "company": "Sterlings Tech",
-    "role": "Full Stack Developer",
-    "startDate": "",
+    "role": "Software Engineer",
+    "startDate": "Jun 2025",
     "endDate": "Present",
-    "description": "Building production platforms — Amana Pay (digital wallet & core-banking fintech) and Scribe (AI study platform with LLM pipelines, collaborative workspaces, and Stripe billing).",
+    "description": "Backend and AI engineering on Redidial (CarGurus), a multi-tenant AI dealership CRM: real-time voice AI agents (LiveKit, Twilio SIP, Deepgram, OpenAI), a campaign engine on NestJS, BullMQ and Redis, and LLM tool calling for inventory search and test-drive booking. Also built Amana Pay, a digital wallet and banking platform, and Scribe, an AI study platform.",
     "sortOrder": 1
   },
   {
     "id": "dappster",
     "company": "DAppster",
-    "role": "Full Stack Developer",
-    "startDate": "",
-    "endDate": "",
-    "description": "Built an AI-powered trading analysis platform — React frontend, Express API with JWT auth, and a Python Gemini agent for image + text-driven market insights.",
+    "role": "Full Stack Engineer",
+    "startDate": "Feb 2025",
+    "endDate": "May 2025",
+    "description": "Built an AI-powered trading analysis platform: Node.js/Express APIs with JWT auth and secure file upload, integrating Google Gemini multimodal (image + text) analysis with a React frontend.",
     "sortOrder": 2
   },
   {
     "id": "wimetrix",
     "company": "Wimetrix",
-    "role": "Full Stack Developer",
-    "startDate": "",
-    "endDate": "",
-    "description": "Developed a real-time garment manufacturing KPI dashboard — Fastify + MSSQL backend and React/Vite frontend for line-wise efficiency, quality, and production monitoring.",
+    "role": "Junior Full Stack Engineer",
+    "startDate": "Sep 2024",
+    "endDate": "Jan 2025",
+    "description": "Built a real-time garment manufacturing KPI dashboard (React, Fastify, MSSQL) tracking line efficiency, rejected pieces and hourly output vs. target, with optimized SQL views and type-safe APIs.",
     "sortOrder": 3
   }
 ]
