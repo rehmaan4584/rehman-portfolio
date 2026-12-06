@@ -27,7 +27,6 @@ export default async function HomePage() {
         github={site.github}
         linkedin={site.linkedin}
         email={site.email}
-        resumeUrl={site.resumeUrl}
         projectCount={projects.length}
       />
 
