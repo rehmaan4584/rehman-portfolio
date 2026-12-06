@@ -106,10 +106,6 @@ export default function AdminDashboard() {
     e.preventDefault();
 
     const image = projectForm.image || editingProject?.image || "";
-    if (!image && !editingProject) {
-      setMsg("Image is required — upload a screenshot first");
-      return;
-    }
 
     const payload = {
       ...projectForm,
