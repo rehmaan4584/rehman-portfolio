@@ -19,6 +19,60 @@
     "sortOrder": 1
   },
   {
+    "id": "amana-pay",
+    "title": "Amana Pay · Sterlings Tech",
+    "category": "professional",
+    "summary": "Retail customers, merchants, and bank staff lacked a single digital channel for wallets, transfers, bill payments, and KYC. Built a full-stack fintech platform (Angular + Node.js) integrating core banking and a national payment switch (SIPS/RTGS), with MPIN/device auth, RBAC, KYC, and real-time transaction dashboards.",
+    "techStack": [
+      "TypeScript",
+      "Node.js",
+      "Express",
+      "Angular",
+      "PostgreSQL",
+      "Redis",
+      "BullMQ",
+      "JWT"
+    ],
+    "image": "",
+    "videoUrl": "",
+    "sortOrder": 2
+  },
+  {
+    "id": "production-line-kpi-dashboard",
+    "title": "Production Line KPI Dashboard · Wimetrix",
+    "category": "professional",
+    "summary": "Line managers lacked real-time, line-wise visibility into manufacturing KPIs, forcing manual monitoring. Built a Fastify + MSSQL backend and React/Vite frontend rendering live line-wise charts, rejected pieces, and hourly output vs. target.",
+    "techStack": [
+      "Node.js",
+      "TypeScript",
+      "Fastify",
+      "MSSQL",
+      "React",
+      "Vite"
+    ],
+    "image": "",
+    "videoUrl": "",
+    "sortOrder": 3
+  },
+  {
+    "id": "ai-trading-analysis",
+    "title": "AI Trading Analysis · DAppster",
+    "category": "professional",
+    "summary": "Users needed an authenticated way to upload trading charts/notes and get AI-driven market analysis. Built a React + Vite frontend with Express JWT auth and a Python Gemini integration for image + text market insights.",
+    "techStack": [
+      "Node.js",
+      "Express",
+      "React",
+      "TypeScript",
+      "Python",
+      "Google Gemini",
+      "JWT"
+    ],
+    "image": "",
+    "videoUrl": "",
+    "sortOrder": 4
+  },
+  {
     "id": "multi-tenant-crm",
     "title": "Multi-Tenant CRM",
     "category": "personal",
