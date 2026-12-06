@@ -24,7 +24,6 @@ export default async function HomePage() {
         title={site.title || "Full-Stack Developer"}
         tagline={site.heroTagline || DEFAULT_TAGLINE}
         summary={site.bio || DEFAULT_SUMMARY}
-        profileImage={site.profileImage}
         github={site.github}
         linkedin={site.linkedin}
         email={site.email}

@@ -19,23 +19,14 @@ export default async function AboutPage() {
           <h2>About</h2>
           <p>{site.title}</p>
         </div>
-        <div className="hero-grid" style={{ marginBottom: "3rem" }}>
-          <div>
-            {(site.aboutBio || site.bio)
-              .split("\n\n")
-              .map((paragraph) => (
-                <p key={paragraph.slice(0, 40)} className="bio about-paragraph">
-                  {paragraph}
-                </p>
-              ))}
-          </div>
-          <div className="profile-image-wrap">
-            {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img
-              src={site.profileImage || "/profile/profile.png"}
-              alt={site.name}
-            />
-          </div>
+        <div style={{ marginBottom: "3rem", maxWidth: "780px" }}>
+          {(site.aboutBio || site.bio)
+            .split("\n\n")
+            .map((paragraph) => (
+              <p key={paragraph.slice(0, 40)} className="bio about-paragraph">
+                {paragraph}
+              </p>
+            ))}
         </div>
 
         {Object.keys(grouped).length > 0 && (

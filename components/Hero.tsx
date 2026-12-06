@@ -9,7 +9,6 @@ export interface HeroProps {
   title: string;
   tagline: string;
   summary: string;
-  profileImage: string;
   github?: string;
   linkedin?: string;
   email?: string;
@@ -65,7 +64,6 @@ export default function Hero({
   title,
   tagline,
   summary,
-  profileImage,
   github,
   linkedin,
   email,
@@ -203,24 +201,6 @@ export default function Hero({
             ))}
           </motion.div>
         </div>
-
-        <motion.div
-          className="hero-visual"
-          initial={{ opacity: 0, scale: 0.96, x: 20 }}
-          animate={{ opacity: 1, scale: 1, x: 0 }}
-          transition={{ duration: 0.65, delay: 0.15, ease }}
-        >
-          <div className="hero-profile-ring" aria-hidden="true" />
-          <div className="hero-profile">
-            {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img
-              src={profileImage || "/profile/profile.png"}
-              alt={`${displayName} — ${title}`}
-              width={260}
-              height={420}
-            />
-          </div>
-        </motion.div>
       </div>
     </section>
   );
