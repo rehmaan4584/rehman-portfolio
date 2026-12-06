@@ -4,8 +4,9 @@ import Footer from "@/components/Footer";
 import "../theme.css";
 
 export const metadata: Metadata = {
-  title: "Portfolio",
-  description: "Full-stack developer portfolio",
+  title: "Abdul Rehman — Backend & AI Engineer",
+  description:
+    "Backend & AI Engineer building real-time voice AI agents, multi-tenant SaaS, and fintech platforms.",
 };
 
 export default function RootLayout({
