@@ -12,7 +12,6 @@ export interface HeroProps {
   github?: string;
   linkedin?: string;
   email?: string;
-  resumeUrl?: string;
   projectCount: number;
 }
 
@@ -67,7 +66,6 @@ export default function Hero({
   github,
   linkedin,
   email,
-  resumeUrl = "/resume.pdf",
   projectCount,
 }: HeroProps) {
   const displayName = name || "Developer";
@@ -147,15 +145,6 @@ export default function Hero({
             <Link href="/projects/personal" className="btn btn-primary hero-btn">
               View Projects
             </Link>
-            <a
-              href={resumeUrl}
-              className="btn btn-outline hero-btn"
-              download
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              Download Resume
-            </a>
           </motion.div>
 
           {socialLinks.length > 0 && (
