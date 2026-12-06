@@ -1,19 +1,21 @@
-{
-  "id": "redidial-voice-agents",
-  "title": "AI Voice Agents & Campaign Engine · Sterlings Tech",
-  "category": "professional",
-  "summary": "Problem: Dealership teams needed AI to handle calls and follow-ups across SMS, email and voice, with a clean handoff to humans. Solution: Built real-time voice AI agents (LiveKit, Deepgram, GPT-4o-mini, Cartesia) with Twilio SIP for inbound and outbound calls, LLM tool calling for inventory search and test-drive booking synced to Google Calendar, a multi-step campaign engine (SMS, email, voice) on BullMQ and Redis, and AI-to-human handoff with Twilio TaskRouter, on Redidial (CarGurus), a multi-tenant dealership CRM.",
-  "techStack": [
-    "TypeScript",
-    "NestJS",
-    "PostgreSQL",
-    "Redis",
-    "BullMQ",
-    "Twilio",
-    "LiveKit",
-    "OpenAI"
-  ],
-  "image": "",
-  "videoUrl": "",
-  "sortOrder": 1
-}
+[
+  {
+    "id": "redidial-voice-agents",
+    "title": "AI Voice Agents & Campaign Engine · Sterlings Tech",
+    "category": "professional",
+    "summary": "Problem: Dealership teams needed AI to handle calls and follow-ups across SMS, email and voice, with a clean handoff to humans. Solution: Built real-time voice AI agents (LiveKit, Deepgram, GPT-4o-mini, Cartesia) with Twilio SIP for inbound and outbound calls, LLM tool calling for inventory search and test-drive booking synced to Google Calendar, a multi-step campaign engine (SMS, email, voice) on BullMQ and Redis, and AI-to-human handoff with Twilio TaskRouter, on Redidial (CarGurus), a multi-tenant dealership CRM.",
+    "techStack": [
+      "TypeScript",
+      "NestJS",
+      "PostgreSQL",
+      "Redis",
+      "BullMQ",
+      "Twilio",
+      "LiveKit",
+      "OpenAI"
+    ],
+    "image": "",
+    "videoUrl": "",
+    "sortOrder": 1
+  }
+]
